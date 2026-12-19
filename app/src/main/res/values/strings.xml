@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Durak Game 🇹🇯</string>
+    <string name="app_subtitle">Classic Offline Card Game</string>
+
+    <!-- Main Menu -->
+    <string name="menu_continue">Continue Game</string>
+    <string name="menu_play_bots">Play vs Bots</string>
+    <string name="menu_play_2v2">Team Mode 2 vs 2</string>
+    <string name="menu_play_bluetooth">Bluetooth Multiplayer</string>
+    <string name="menu_statistics">Statistics</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_rules">Rules</string>
+
+    <!-- Setup Screen -->
+    <string name="setup_title">Game Setup</string>
+    <string name="setup_title_2v2">Team 2 vs 2 Setup</string>
+    <string name="setup_players_count">Number of Players</string>
+    <string name="setup_variant">Game Variant</string>
+    <string name="variant_podkidnoy">Throw-in (Podkidnoy)</string>
+    <string name="variant_perevodnoy">Transfer (Perevodnoy)</string>
+    <string name="setup_proezdnoy">With Trump Pass (Proezdnoy)</string>
+    <string name="setup_proezdnoy_desc">Show a matching trump once per round to transfer without playing it</string>
+    <string name="setup_deck_size">Deck Size</string>
+    <string name="deck_24">24 cards (9–A)</string>
+    <string name="deck_36">36 cards (6–A)</string>
+    <string name="deck_52">52 cards (2–A)</string>
+    <string name="setup_bot_difficulty">Bot Difficulty</string>
+    <string name="diff_novice">1. Novice</string>
+    <string name="diff_easy">2. Easy</string>
+    <string name="diff_medium">3. Medium</string>
+    <string name="diff_hard">4. Hard</string>
+    <string name="diff_master">5. Master</string>
+    <string name="setup_throw_in">Who Can Throw In</string>
+    <string name="throw_neighbors">Neighbors Only</string>
+    <string name="throw_all">All Players</string>
+    <string name="setup_first_bito_5">First Discard Limit: 5 Cards</string>
+    <string name="setup_throw_after_take">Allow Throw-in After Take</string>
+    <string name="setup_allow_pogony">Count Pogony (Shoulder Straps)</string>
+    <string name="setup_start_game">Start Game</string>
+    <string name="setup_warning_too_many_players">Too many players (%1$d) for a %2$d-card deck. Maximum allowed is %3$d players.</string>
+
+    <!-- Suits and Ranks -->
+    <string name="suit_spades_nom">Spades</string>
+    <string name="suit_hearts_nom">Hearts</string>
+    <string name="suit_diamonds_nom">Diamonds</string>
+    <string name="suit_clubs_nom">Clubs</string>
+
+    <string name="suit_spades_gen">Spades</string>
+    <string name="suit_hearts_gen">Hearts</string>
+    <string name="suit_diamonds_gen">Diamonds</string>
+    <string name="suit_clubs_gen">Clubs</string>
+
+    <string name="rank_2">Two</string>
+    <string name="rank_3">Three</string>
+    <string name="rank_4">Four</string>
+    <string name="rank_5">Five</string>
+    <string name="rank_6">Six</string>
+    <string name="rank_7">Seven</string>
+    <string name="rank_8">Eight</string>
+    <string name="rank_9">Nine</string>
+    <string name="rank_10">Ten</string>
+    <string name="rank_j">Jack</string>
+    <string name="rank_q">Queen</string>
+    <string name="rank_k">King</string>
+    <string name="rank_a">Ace</string>
+
+    <string name="card_name_format">%1$s of %2$s</string>
+    <string name="card_trump_suffix">%1$s, trump</string>
+    <string name="hint_can_beat">can beat</string>
+    <string name="hint_can_throw_in">can throw in</string>
+    <string name="hint_can_transfer">can transfer</string>
+    <string name="hint_can_attack">can play</string>
+
+    <!-- Game Screen -->
+    <string name="player_you">You</string>
+    <string name="player_ally">Ally</string>
+    <string name="player_bot_format">Bot %1$d</string>
+    <string name="team_ally">Ally</string>
+    <string name="team_opponent">Opponent</string>
+    <string name="team_label_0">Your Team</string>
+    <string name="team_label_1">Opponents</string>
+    <string name="btn_speak_table">Table &amp; Trump</string>
+    <string name="btn_speak_deck">Deck &amp; Opponents</string>
+    <string name="btn_bito">Discard (Bito)</string>
+    <string name="btn_pass">Pass</string>
+    <string name="btn_take">Take Cards</string>
+    <string name="btn_confirm_move">Confirm Move</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_back">Back</string>
+    <string name="label_deck_short">Deck: %1$d</string>
+    <string name="label_discard_short">Out: %1$d</string>
+    <string name="label_trump_short">Trump: %1$s</string>
+    <string name="label_cards_short">%1$d cards</string>
+    <string name="label_player_out">Out</string>
+    <string name="label_role_attack">Attack</string>
+    <string name="label_role_defend">Defend</string>
+    <string name="status_your_attack">Your turn to attack</string>
+    <string name="status_your_defense">Your turn to defend</string>
+    <string name="status_your_throw_in">Throw in or pass</string>
+    <string name="status_waiting_player">Turn: %1$s</string>
+    <string name="dialog_choose_action_title">Choose action for %1$s</string>
+    <string name="action_beat_card">Beat %1$s</string>
+    <string name="action_transfer_with_card">Transfer attack</string>
+    <string name="action_proezdnoy_with_card">Show trump pass (Proezdnoy)</string>
+    <string name="dialog_confirm_card">Play %1$s?</string>
+    <string name="dialog_exit_game_title">Leave current game?</string>
+    <string name="dialog_exit_game_msg">Your offline game is saved automatically so you can continue later.</string>
+    <string name="dialog_exit_bt_msg">Leaving will disconnect the Bluetooth game.</string>
+    <string name="btn_leave">Leave</string>
+    <string name="btn_stay">Stay</string>
+    <string name="btn_play_again">Play Again</string>
+    <string name="btn_main_menu">Main Menu</string>
+
+    <!-- Announcements & Events -->
+    <string name="announce_trump_is">Trump suit is %1$s</string>
+    <string name="announce_table_empty">The table is empty.</string>
+    <string name="announce_undefended_cards">Undefended: %1$s</string>
+    <string name="announce_defended_cards">Defended: %1$s</string>
+    <string name="announce_defended_pair">%1$s beaten by %2$s</string>
+    <string name="announce_your_turn">It is your turn.</string>
+    <string name="announce_player_turn">It is %1$s\'s turn.</string>
+    <string name="announce_deck_count">%1$d cards left in deck</string>
+    <string name="announce_player_cards">%1$s has %2$d cards</string>
+    <string name="announce_player_out_short">%1$s is out of cards</string>
+    <string name="event_attacked">%1$s played %2$s</string>
+    <string name="event_thrown_in">%1$s threw in %2$s</string>
+    <string name="event_defended">%1$s defended with %2$s</string>
+    <string name="event_defended_detailed">%1$s beat %3$s with %2$s</string>
+    <string name="event_transferred">%1$s transferred with %2$s to %3$s</string>
+    <string name="event_proezdnoy">%1$s showed trump %2$s and transferred to %3$s</string>
+    <string name="event_declared_take">%1$s is taking the cards</string>
+    <string name="event_took_cards">%1$s took %2$d cards</string>
+    <string name="event_bito">Bito! Cards discarded.</string>
+    <string name="event_passed">%1$s passed</string>
+    <string name="event_player_out">%1$s is out of cards</string>
+    <string name="result_win_title">Victory!</string>
+    <string name="result_lose_title">Defeat (Durak)</string>
+    <string name="result_draw_title">Draw!</string>
+    <string name="result_pogony_win_title">Victory with Pogony!</string>
+    <string name="result_pogony_double_win_title">Double Pogony!</string>
+    <string name="result_pogony_lose_title">You Got Pogony!</string>
+    <string name="result_loser_name">Loser: %1$s</string>
+    <string name="result_team_win">Your team won!</string>
+    <string name="result_team_lose">Opponent team won.</string>
+
+    <!-- Bluetooth -->
+    <string name="bt_title">Bluetooth Multiplayer</string>
+    <string name="bt_not_supported">Bluetooth is not supported on this device.</string>
+    <string name="bt_disabled">Bluetooth is turned off. Please enable Bluetooth to play with nearby devices.</string>
+    <string name="bt_enable_btn">Enable Bluetooth</string>
+    <string name="bt_perm_title">Bluetooth Permissions Required</string>
+    <string name="bt_perm_rationale">Durak.TJ needs Bluetooth permissions only to find nearby players and connect tables without internet.</string>
+    <string name="bt_perm_denied">Bluetooth permissions were denied. You can still play offline against bots.</string>
+    <string name="bt_create_table">Create Table (Host)</string>
+    <string name="bt_join_table">Join Table</string>
+    <string name="bt_host_waiting">Waiting for players to connect… (%1$d/%2$d)</string>
+    <string name="bt_make_discoverable">Make Device Discoverable</string>
+    <string name="bt_fill_with_bots">Fill empty seats with bots</string>
+    <string name="bt_start_match">Start Bluetooth Game</string>
+    <string name="bt_scan_devices">Scan Nearby Devices</string>
+    <string name="bt_paired_devices">Paired &amp; Nearby Devices</string>
+    <string name="bt_connecting">Connecting to %1$s…</string>
+    <string name="bt_connected_waiting">Connected! Waiting for host to start…</string>
+    <string name="bt_peer_disconnected_title">Player Disconnected</string>
+    <string name="bt_peer_disconnected_msg">%1$s lost connection. Continue the match by replacing them with a bot?</string>
+    <string name="bt_replace_with_bot">Replace with Bot</string>
+    <string name="bt_end_match">End Match</string>
+    <string name="bt_host_disconnected">Connection to host was lost.</string>
+    <string name="bt_player_replaced_by_bot">%1$s was replaced by a bot.</string>
+    <string name="bt_your_name">Your Name</string>
+    <string name="bt_mode_2v2">Team Mode 2 vs 2 (4 players)</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_auto">System Default (Auto)</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_tg">Тоҷикӣ</string>
+    <string name="lang_en">English</string>
+    <string name="settings_theme">Table Theme</string>
+    <string name="theme_green">Classic Green Felt</string>
+    <string name="theme_blue">Deep Blue</string>
+    <string name="theme_burgundy">Evening Burgundy</string>
+    <string name="theme_light">Light Theme</string>
+    <string name="settings_low_vision_section">Low-Vision &amp; Visual Adaptation</string>
+    <string name="settings_high_contrast">Low-Vision / High Contrast Mode</string>
+    <string name="settings_four_color">4-Color Deck (Spades, Hearts, Blue Diamonds, Green Clubs)</string>
+    <string name="settings_card_size">Card &amp; Font Size</string>
+    <string name="size_normal">Normal</string>
+    <string name="size_large">Large</string>
+    <string name="size_xlarge">Extra Large</string>
+    <string name="settings_sort_mode">Hand Sorting</string>
+    <string name="sort_suit">By Suit (Trumps on Right)</string>
+    <string name="sort_rank">By Rank</string>
+    <string name="sort_none">No Sorting</string>
+    <string name="settings_animation">Animations</string>
+    <string name="anim_smooth">Smooth</string>
+    <string name="anim_fast">Fast</string>
+    <string name="anim_off">Off</string>
+    <string name="settings_accessibility_section">Screen Reader &amp; Controls</string>
+    <string name="settings_confirm_move">Move Confirmation (prevent accidental taps)</string>
+    <string name="settings_verbosity">Announcement Detail</string>
+    <string name="verbosity_concise">Concise</string>
+    <string name="verbosity_detailed">Detailed</string>
+    <string name="settings_bot_speed">Bot Move Speed</string>
+    <string name="speed_slow">Slow</string>
+    <string name="speed_medium">Medium</string>
+    <string name="speed_fast">Fast</string>
+    <string name="settings_audio_section">Sound, Voice-Over &amp; Haptics</string>
+    <string name="settings_sound_enabled">Card Sound Effects</string>
+    <string name="settings_sound_volume">Sound Volume: %1$d%%</string>
+    <string name="settings_voice_mode">Voice-Over</string>
+    <string name="voice_mode_off">Off</string>
+    <string name="voice_mode_events">Events Only</string>
+    <string name="voice_mode_full">Full (Events &amp; Cards)</string>
+    <string name="settings_voice_volume">Voice-Over Volume: %1$d%%</string>
+    <string name="settings_vibration">Haptic Feedback (Vibration)</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_overall">Overall</string>
+    <string name="stats_by_mode">By Mode</string>
+    <string name="stats_by_difficulty">By Bot Difficulty</string>
+    <string name="stats_played">Played</string>
+    <string name="stats_wins">Wins</string>
+    <string name="stats_losses">Losses</string>
+    <string name="stats_draws">Draws</string>
+    <string name="stats_win_rate">Win Rate</string>
+    <string name="stats_best_streak">Best Streak</string>
+    <string name="stats_pogony_given">Pogony Given</string>
+    <string name="stats_pogony_received">Pogony Received</string>
+    <string name="stats_reset">Reset Statistics</string>
+    <string name="stats_reset_confirm_title">Reset all statistics?</string>
+    <string name="stats_reset_confirm_msg">This will permanently clear all recorded wins, losses, streaks, and pogony counts.</string>
+
+    <!-- Rules Screen -->
+    <string name="rules_title">Rules of Durak</string>
+    <string name="rules_body">
+        Goal: Be the first to get rid of all cards in your hand. The last player left with cards is the Durak (loser).\n\n
+        1. Deal &amp; Trump: Each player is dealt 6 cards. The bottom card of the deck sets the trump suit. In the first match, the player with the lowest trump attacks first; in the next match, the attack goes under the previous loser.\n\n
+        2. Attack &amp; Defense: The attacker plays a card. The defender must beat it with a higher card of the same suit or a trump card (trumps are beaten only by higher trumps). If unable or unwilling to defend, the defender takes all cards on the table.\n\n
+        3. Throw-in (Podkidnoy): Attackers may throw in extra cards matching any rank already on the table, up to the round limit (5 cards before the first discard if enabled, then 6 cards, and never more than the defender\'s initial hand size).\n\n
+        4. Transfer (Perevodnoy): Before beating any card on the table, the defender can play a card of the same rank to transfer the attack to the next player (if they have enough cards). With \"Proezdnoy\" enabled, showing a matching trump transfers once per round without playing the card.\n\n
+        5. Team Mode 2 vs 2: Partners sit opposite each other and never attack each other. A team wins when both partners exit the game.\n\n
+        6. Draw: If the last active players exit on the same round, the game ends in a draw.\n\n
+        7. Pogony (Shoulder Straps): When enabled, if the deck is empty and the winner exits on the final round by playing only Sixes (or Nines in a 24-card deck, including trump) which the loser fails to beat and takes, the loser is awarded Pogony (single or double).
+    </string>
+    <string name="settings_playable_first">Playable Cards First</string>
+    <string name="settings_ru_suit_style">Russian Suit Naming Style</string>
+    <string name="suit_style_classic">Classic (пики, черви, бубны, трефы)</string>
+    <string name="suit_style_folk">Colloquial (пики, сердце, кирпич, крест)</string>
+</resources>

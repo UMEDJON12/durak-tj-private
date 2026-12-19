@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Игра дурака 🇹🇯</string>
+    <string name="app_subtitle">Классическая офлайн карточная игра</string>
+
+    <!-- Main Menu -->
+    <string name="menu_continue">Продолжить игру</string>
+    <string name="menu_play_bots">Игра против ботов</string>
+    <string name="menu_play_2v2">Командная игра 2 на 2</string>
+    <string name="menu_play_bluetooth">Игра по Bluetooth</string>
+    <string name="menu_statistics">Статистика</string>
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_rules">Правила игры</string>
+
+    <!-- Setup Screen -->
+    <string name="setup_title">Настройка партии</string>
+    <string name="setup_title_2v2">Настройка режима 2 на 2</string>
+    <string name="setup_players_count">Число игроков</string>
+    <string name="setup_variant">Вид игры</string>
+    <string name="variant_podkidnoy">Подкидной</string>
+    <string name="variant_perevodnoy">Переводной</string>
+    <string name="setup_proezdnoy">С проездным</string>
+    <string name="setup_proezdnoy_desc">Показать козырь того же достоинства 1 раз за ход для перевода без сброса карты</string>
+    <string name="setup_deck_size">Размер колоды</string>
+    <string name="deck_24">24 карты (от 9 до туза)</string>
+    <string name="deck_36">36 карт (от 6 до туза)</string>
+    <string name="deck_52">52 карты (от 2 до туза)</string>
+    <string name="setup_bot_difficulty">Сложность ботов</string>
+    <string name="diff_novice">1. Новичок</string>
+    <string name="diff_easy">2. Лёгкий</string>
+    <string name="diff_medium">3. Средний</string>
+    <string name="diff_hard">4. Сложный</string>
+    <string name="diff_master">5. Мастер</string>
+    <string name="setup_throw_in">Кто подкидывает</string>
+    <string name="throw_neighbors">Только соседи</string>
+    <string name="throw_all">Все игроки</string>
+    <string name="setup_first_bito_5">Первый отбой — 5 карт</string>
+    <string name="setup_throw_after_take">Подкидывание после «Беру»</string>
+    <string name="setup_allow_pogony">Учитывать погоны</string>
+    <string name="setup_start_game">Начать игру</string>
+    <string name="setup_warning_too_many_players">Слишком много игроков (%1$d) для колоды из %2$d карт. Максимум для этой колоды — %3$d игроков.</string>
+
+    <!-- Suits and Ranks -->
+    <string name="suit_spades_nom">Пики</string>
+    <string name="suit_hearts_nom">Червы</string>
+    <string name="suit_diamonds_nom">Бубны</string>
+    <string name="suit_clubs_nom">Трефы</string>
+
+    <string name="suit_spades_gen">пик</string>
+    <string name="suit_hearts_gen">червей</string>
+    <string name="suit_diamonds_gen">бубен</string>
+    <string name="suit_clubs_gen">треф</string>
+
+    <string name="rank_2">Двойка</string>
+    <string name="rank_3">Тройка</string>
+    <string name="rank_4">Четвёрка</string>
+    <string name="rank_5">Пятёрка</string>
+    <string name="rank_6">Шестёрка</string>
+    <string name="rank_7">Семёрка</string>
+    <string name="rank_8">Восьмёрка</string>
+    <string name="rank_9">Девятка</string>
+    <string name="rank_10">Десятка</string>
+    <string name="rank_j">Валет</string>
+    <string name="rank_q">Дама</string>
+    <string name="rank_k">Король</string>
+    <string name="rank_a">Туз</string>
+
+    <string name="card_name_format">%1$s %2$s</string>
+    <string name="card_trump_suffix">%1$s, козырь</string>
+    <string name="hint_can_beat">можно побить</string>
+    <string name="hint_can_throw_in">можно подкинуть</string>
+    <string name="hint_can_transfer">можно перевести</string>
+    <string name="hint_can_attack">можно сходить</string>
+
+    <!-- Game Screen -->
+    <string name="player_you">Вы</string>
+    <string name="player_ally">Союзник</string>
+    <string name="player_bot_format">Бот %1$d</string>
+    <string name="team_ally">Союзник</string>
+    <string name="team_opponent">Соперник</string>
+    <string name="team_label_0">Ваша команда</string>
+    <string name="team_label_1">Соперники</string>
+    <string name="btn_speak_table">Стол и козырь</string>
+    <string name="btn_speak_deck">Колода и соперники</string>
+    <string name="btn_bito">Бито</string>
+    <string name="btn_pass">Пас</string>
+    <string name="btn_take">Взять</string>
+    <string name="btn_confirm_move">Подтвердить ход</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_ok">ОК</string>
+    <string name="btn_back">Назад</string>
+    <string name="label_deck_short">Колода: %1$d</string>
+    <string name="label_discard_short">Бито: %1$d</string>
+    <string name="label_trump_short">Козырь: %1$s</string>
+    <string name="label_cards_short">%1$d карт</string>
+    <string name="label_player_out">Вышел</string>
+    <string name="label_role_attack">Ходит</string>
+    <string name="label_role_defend">Отбивается</string>
+    <string name="status_your_attack">Ваш ход</string>
+    <string name="status_your_defense">Отбивайтесь</string>
+    <string name="status_your_throw_in">Подкидывайте или «Бито»</string>
+    <string name="status_waiting_player">Ход: %1$s</string>
+    <string name="dialog_choose_action_title">Действие для карты: %1$s</string>
+    <string name="action_beat_card">Побить %1$s</string>
+    <string name="action_transfer_with_card">Перевести ход</string>
+    <string name="action_proezdnoy_with_card">Перевести с проездным</string>
+    <string name="dialog_confirm_card">Сыграть карту %1$s?</string>
+    <string name="dialog_exit_game_title">Выйти из партии?</string>
+    <string name="dialog_exit_game_msg">Офлайн-партия сохраняется автоматически, вы сможете продолжить позже.</string>
+    <string name="dialog_exit_bt_msg">Выход разорвёт Bluetooth-соединение с этим столом.</string>
+    <string name="btn_leave">Выйти</string>
+    <string name="btn_stay">Остаться</string>
+    <string name="btn_play_again">Сыграть ещё</string>
+    <string name="btn_main_menu">Главное меню</string>
+
+    <!-- Announcements & Events -->
+    <string name="announce_trump_is">Козырь: %1$s</string>
+    <string name="announce_table_empty">Стол пуст.</string>
+    <string name="announce_undefended_cards">Непобитые: %1$s</string>
+    <string name="announce_defended_cards">Побитые: %1$s</string>
+    <string name="announce_defended_pair">%1$s побита %2$s</string>
+    <string name="announce_your_turn">Сейчас ваш ход.</string>
+    <string name="announce_player_turn">Сейчас ходит %1$s.</string>
+    <string name="announce_deck_count">В колоде осталось карт: %1$d</string>
+    <string name="announce_player_cards">%1$s: карт %2$d</string>
+    <string name="announce_player_out_short">%1$s вышел из игры</string>
+    <string name="event_attacked">%1$s пошёл %2$s</string>
+    <string name="event_thrown_in">%1$s подкинул %2$s</string>
+    <string name="event_defended">%1$s отбился %2$s</string>
+    <string name="event_defended_detailed">%1$s побил %3$s картой %2$s</string>
+    <string name="event_transferred">%1$s перевёл картой %2$s на %3$s</string>
+    <string name="event_proezdnoy">%1$s показал козырь %2$s и перевёл на %3$s</string>
+    <string name="event_declared_take">%1$s берёт карты</string>
+    <string name="event_took_cards">%1$s взял карт: %2$d</string>
+    <string name="event_bito">Бито!</string>
+    <string name="event_passed">%1$s сказал пас</string>
+    <string name="event_player_out">%1$s вышел из игры</string>
+    <string name="result_win_title">Победа!</string>
+    <string name="result_lose_title">Поражение (Дурак)</string>
+    <string name="result_draw_title">Ничья!</string>
+    <string name="result_pogony_win_title">Победа с погонами!</string>
+    <string name="result_pogony_double_win_title">Двойные погоны!</string>
+    <string name="result_pogony_lose_title">Вам повесили погоны!</string>
+    <string name="result_loser_name">Проигравший: %1$s</string>
+    <string name="result_team_win">Ваша команда победила!</string>
+    <string name="result_team_lose">Победила команда соперников.</string>
+
+    <!-- Bluetooth -->
+    <string name="bt_title">Игра по Bluetooth</string>
+    <string name="bt_not_supported">Bluetooth не поддерживается на этом устройстве.</string>
+    <string name="bt_disabled">Bluetooth выключен. Включите Bluetooth для игры поблизости без интернета.</string>
+    <string name="bt_enable_btn">Включить Bluetooth</string>
+    <string name="bt_perm_title">Нужны разрешения Bluetooth</string>
+    <string name="bt_perm_rationale">Приложению «Дурак.TJ» нужны разрешения Bluetooth только для поиска устройств рядом и локальной игры без интернета.</string>
+    <string name="bt_perm_denied">Разрешения Bluetooth не выданы. Вы можете продолжить игру офлайн против ботов.</string>
+    <string name="bt_create_table">Создать стол</string>
+    <string name="bt_join_table">Присоединиться к столу</string>
+    <string name="bt_host_waiting">Ожидание игроков… (%1$d/%2$d)</string>
+    <string name="bt_make_discoverable">Сделать устройство видимым</string>
+    <string name="bt_fill_with_bots">Добить свободные места ботами</string>
+    <string name="bt_start_match">Начать игру по Bluetooth</string>
+    <string name="bt_scan_devices">Найти устройства рядом</string>
+    <string name="bt_paired_devices">Сопряжённые и найденные устройства</string>
+    <string name="bt_connecting">Подключение к %1$s…</string>
+    <string name="bt_connected_waiting">Подключено! Ожидание старта от хоста…</string>
+    <string name="bt_peer_disconnected_title">Игрок отключился</string>
+    <string name="bt_peer_disconnected_msg">%1$s потерял связь. Продолжить партию с заменой игрока ботом?</string>
+    <string name="bt_replace_with_bot">Заменить ботом</string>
+    <string name="bt_end_match">Завершить партию</string>
+    <string name="bt_host_disconnected">Связь с хостом потеряна.</string>
+    <string name="bt_player_replaced_by_bot">%1$s заменён ботом.</string>
+    <string name="bt_your_name">Ваше имя</string>
+    <string name="bt_mode_2v2">Командный режим 2 на 2 (4 игрока)</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_language">Язык интерфейса</string>
+    <string name="lang_auto">Авто (язык системы)</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_tg">Тоҷикӣ</string>
+    <string name="lang_en">English</string>
+    <string name="settings_theme">Тема стола</string>
+    <string name="theme_green">Классическое зелёное сукно</string>
+    <string name="theme_blue">Глубокий синий</string>
+    <string name="theme_burgundy">Бордовый вечерний</string>
+    <string name="theme_light">Светлая тема</string>
+    <string name="settings_low_vision_section">Для слабовидящих и визуал</string>
+    <string name="settings_high_contrast">Режим для слабовидящих / Высокий контраст</string>
+    <string name="settings_four_color">4-цветная колода (синие бубны, зелёные трефы)</string>
+    <string name="settings_card_size">Размер карт и шрифта</string>
+    <string name="size_normal">Обычный</string>
+    <string name="size_large">Крупный</string>
+    <string name="size_xlarge">Очень крупный</string>
+    <string name="settings_sort_mode">Сортировка карт в руке</string>
+    <string name="sort_suit">По мастям (козыри справа)</string>
+    <string name="sort_rank">По достоинству</string>
+    <string name="sort_none">Без сортировки</string>
+    <string name="settings_animation">Анимации</string>
+    <string name="anim_smooth">Плавные</string>
+    <string name="anim_fast">Быстрые</string>
+    <string name="anim_off">Отключены</string>
+    <string name="settings_accessibility_section">Скринридер и управление</string>
+    <string name="settings_confirm_move">Подтверждение хода (защита от случайных нажатий)</string>
+    <string name="settings_verbosity">Подробность озвучивания</string>
+    <string name="verbosity_concise">Кратко</string>
+    <string name="verbosity_detailed">Подробно</string>
+    <string name="settings_bot_speed">Темп ходов ботов</string>
+    <string name="speed_slow">Медленно</string>
+    <string name="speed_medium">Средне</string>
+    <string name="speed_fast">Быстро</string>
+    <string name="settings_audio_section">Звук, озвучка и вибрация</string>
+    <string name="settings_sound_enabled">Звуковые эффекты карт</string>
+    <string name="settings_sound_volume">Громкость звуков: %1$d%%</string>
+    <string name="settings_voice_mode">Голосовая озвучка</string>
+    <string name="voice_mode_off">Выключена</string>
+    <string name="voice_mode_events">Только события</string>
+    <string name="voice_mode_full">Полная (события и карты)</string>
+    <string name="settings_voice_volume">Громкость озвучки: %1$d%%</string>
+    <string name="settings_vibration">Виброотклик</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Статистика</string>
+    <string name="stats_overall">Общая</string>
+    <string name="stats_by_mode">По режимам</string>
+    <string name="stats_by_difficulty">По сложности ботов</string>
+    <string name="stats_played">Партий</string>
+    <string name="stats_wins">Побед</string>
+    <string name="stats_losses">Поражений</string>
+    <string name="stats_draws">Ничьих</string>
+    <string name="stats_win_rate">Процент побед</string>
+    <string name="stats_best_streak">Лучшая серия</string>
+    <string name="stats_pogony_given">Повешено погонов</string>
+    <string name="stats_pogony_received">Получено погонов</string>
+    <string name="stats_reset">Сбросить статистику</string>
+    <string name="stats_reset_confirm_title">Сбросить всю статистику?</string>
+    <string name="stats_reset_confirm_msg">Все сохранённые победы, поражения, серии и счётчики погонов будут удалены без возможности восстановления.</string>
+
+    <!-- Rules Screen -->
+    <string name="rules_title">Правила игры «Дурак»</string>
+    <string name="rules_body">
+        Цель игры — как можно быстрее избавиться от всех карт на руках. Последний игрок, оставшийся с картами, проигрывает («дурак»).\n\n
+        1. Раздача и козырь: каждому игроку раздаётся по 6 карт, нижняя карта колоды определяет козырную масть. В первой партии первым ходит обладатель младшего козыря, в следующей — под проигравшего.\n\n
+        2. Атака и защита: атакующий выкладывает карту, защищающийся должен побить её старшей картой той же масти или козырем (козырь бьётся только старшим козырем). Если отбиться нельзя или невыгодно — игрок нажимает «Взять».\n\n
+        3. Подкидной: атакующие могут подкидывать карты того же достоинства, что уже лежат на столе, но не больше лимита (5 карт до первого «Бито» при включённой опции, затем 6 карт и не больше числа карт у защищающегося на начало хода).\n\n
+        4. Переводной: пока на столе нет побитых карт, защищающийся может перевести атаку на следующего игрока картой того же достоинства. При включённой опции «С проездным» можно один раз за ход показать козырь того же достоинства, не сбрасывая его.\n\n
+        5. Режим «2 на 2»: союзники сидят друг напротив друга и не атакуют друг друга. Победа засчитывается, когда оба союзника вышли из игры.\n\n
+        6. Ничья: если последние игроки выходят в один ход, засчитывается ничья.\n\n
+        7. Погоны: при включённом правиле, если колода пуста, победитель выходит в финальном раунде исключительно шестёрками любой масти (в колоде из 24 карт — девятками), а защищающийся не отбивается и забирает их, проигравшему вешаются погоны (одинарные или двойные).
+    </string>
+    <string name="settings_playable_first">Подходящие карты в начале руки</string>
+    <string name="settings_ru_suit_style">Стиль названий мастей (рус.)</string>
+    <string name="suit_style_classic">Классический (пики, черви, бубны, трефы)</string>
+    <string name="suit_style_folk">Разговорный (пики, сердце, кирпич, крест)</string>
+</resources>

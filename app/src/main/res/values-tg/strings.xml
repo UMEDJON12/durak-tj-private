@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Бозии дурак 🇹🇯</string>
+    <string name="app_subtitle">Бозии классикии кортӣ бе интернет</string>
+
+    <!-- Main Menu -->
+    <string name="menu_continue">Идомаи бозӣ</string>
+    <string name="menu_play_bots">Бозӣ зидди ботҳо</string>
+    <string name="menu_play_2v2">Бозии дастаӣ 2 ба 2</string>
+    <string name="menu_play_bluetooth">Бозӣ тавассути Bluetooth</string>
+    <string name="menu_statistics">Омор</string>
+    <string name="menu_settings">Танзимот</string>
+    <string name="menu_rules">Қоидаҳои бозӣ</string>
+
+    <!-- Setup Screen -->
+    <string name="setup_title">Танзими бозӣ</string>
+    <string name="setup_title_2v2">Танзими бозии 2 ба 2</string>
+    <string name="setup_players_count">Шумораи бозигарон</string>
+    <string name="setup_variant">Намуди бозӣ</string>
+    <string name="variant_podkidnoy">Партофтанӣ (Подкидной)</string>
+    <string name="variant_perevodnoy">Гузарониданӣ (Переводной)</string>
+    <string name="setup_proezdnoy">Бо козири нишондод (Проездной)</string>
+    <string name="setup_proezdnoy_desc">Нишон додани козири ҳамқиммат 1 маротиба дар як гард барои гузаронидани навбат бе партофтани корт</string>
+    <string name="setup_deck_size">Шумораи кортҳо</string>
+    <string name="deck_24">24 корт (аз 9 то туз)</string>
+    <string name="deck_36">36 корт (аз 6 то туз)</string>
+    <string name="deck_52">52 корт (аз 2 то туз)</string>
+    <string name="setup_bot_difficulty">Сатҳи душвории ботҳо</string>
+    <string name="diff_novice">1. Навкор</string>
+    <string name="diff_easy">2. Осон</string>
+    <string name="diff_medium">3. Миёна</string>
+    <string name="diff_hard">4. Душвор</string>
+    <string name="diff_master">5. Устод</string>
+    <string name="setup_throw_in">Кӣ корт партофта метавонад</string>
+    <string name="throw_neighbors">Танҳо ҳамсояҳо</string>
+    <string name="throw_all">Ҳамаи бозигарон</string>
+    <string name="setup_first_bito_5">Аввалин «Бито» — 5 корт</string>
+    <string name="setup_throw_after_take">Партофтани корт пас аз «Мегирам»</string>
+    <string name="setup_allow_pogony">Ба ҳисоб гирифтани погонҳо</string>
+    <string name="setup_start_game">Оғози бозӣ</string>
+    <string name="setup_warning_too_many_players">Барои %2$d корт шумораи бозигарон (%1$d) аз ҳад зиёд аст. Ҳадди аксар — %3$d бозигар.</string>
+
+    <!-- Suits and Ranks -->
+    <string name="suit_spades_nom">Қарға</string>
+    <string name="suit_hearts_nom">Дил</string>
+    <string name="suit_diamonds_nom">Хишт</string>
+    <string name="suit_clubs_nom">Чилик</string>
+
+    <string name="suit_spades_gen">қарға</string>
+    <string name="suit_hearts_gen">дил</string>
+    <string name="suit_diamonds_gen">хишт</string>
+    <string name="suit_clubs_gen">чилик</string>
+
+    <string name="rank_2">Дуи</string>
+    <string name="rank_3">Сеи</string>
+    <string name="rank_4">Чори</string>
+    <string name="rank_5">Панҷи</string>
+    <string name="rank_6">Шаши</string>
+    <string name="rank_7">Ҳафти</string>
+    <string name="rank_8">Ҳашти</string>
+    <string name="rank_9">Нуҳи</string>
+    <string name="rank_10">Даҳи</string>
+    <string name="rank_j">Сарбози</string>
+    <string name="rank_q">Маликаи</string>
+    <string name="rank_k">Шоҳи</string>
+    <string name="rank_a">Тузи</string>
+
+    <string name="card_name_format">%1$s %2$s</string>
+    <string name="card_trump_suffix">%1$s, козир</string>
+    <string name="hint_can_beat">задан мумкин</string>
+    <string name="hint_can_throw_in">партофтан мумкин</string>
+    <string name="hint_can_transfer">гузаронидан мумкин</string>
+    <string name="hint_can_attack">рафтан мумкин</string>
+
+    <!-- Game Screen -->
+    <string name="player_you">Шумо</string>
+    <string name="player_ally">Ҳамдаста</string>
+    <string name="player_bot_format">Бот %1$d</string>
+    <string name="team_ally">Ҳамдаста</string>
+    <string name="team_opponent">Ҳариф</string>
+    <string name="team_label_0">Дастаи шумо</string>
+    <string name="team_label_1">Ҳарифон</string>
+    <string name="btn_speak_table">Миз ва козир</string>
+    <string name="btn_speak_deck">Даста ва ҳарифон</string>
+    <string name="btn_bito">Бито</string>
+    <string name="btn_pass">Пас</string>
+    <string name="btn_take">Мегирам</string>
+    <string name="btn_confirm_move">Тасдиқи гард</string>
+    <string name="btn_cancel">Бекор</string>
+    <string name="btn_ok">Хуб</string>
+    <string name="btn_back">Бозгашт</string>
+    <string name="label_deck_short">Даста: %1$d</string>
+    <string name="label_discard_short">Бито: %1$d</string>
+    <string name="label_trump_short">Козир: %1$s</string>
+    <string name="label_cards_short">%1$d корт</string>
+    <string name="label_player_out">Баромад</string>
+    <string name="label_role_attack">Меравад</string>
+    <string name="label_role_defend">Муҳофизат</string>
+    <string name="status_your_attack">Навбати шумо</string>
+    <string name="status_your_defense">Муҳофизат кунед</string>
+    <string name="status_your_throw_in">Корт партоед ё «Бито»</string>
+    <string name="status_waiting_player">Навбат: %1$s</string>
+    <string name="dialog_choose_action_title">Амал барои корт: %1$s</string>
+    <string name="action_beat_card">Задани %1$s</string>
+    <string name="action_transfer_with_card">Гузаронидани навбат</string>
+    <string name="action_proezdnoy_with_card">Гузаронидан бо козири нишондод</string>
+    <string name="dialog_confirm_card">Корти %1$s-ро мебозед?</string>
+    <string name="dialog_exit_game_title">Аз бозӣ мебароед?</string>
+    <string name="dialog_exit_game_msg">Бозии офлайн худкор захира мешавад, баъдтар идома дода метавонед.</string>
+    <string name="dialog_exit_bt_msg">Баромадан пайвасти Bluetooth-ро қатъ мекунад.</string>
+    <string name="btn_leave">Баромадан</string>
+    <string name="btn_stay">Мондан</string>
+    <string name="btn_play_again">Боз бозӣ кардан</string>
+    <string name="btn_main_menu">Менюи асосӣ</string>
+
+    <!-- Announcements & Events -->
+    <string name="announce_trump_is">Козир: %1$s</string>
+    <string name="announce_table_empty">Миз холӣ аст.</string>
+    <string name="announce_undefended_cards">Заданашуда: %1$s</string>
+    <string name="announce_defended_cards">Задашуда: %1$s</string>
+    <string name="announce_defended_pair">%1$s бо %2$s зада шуд</string>
+    <string name="announce_your_turn">Ҳоло навбати шумост.</string>
+    <string name="announce_player_turn">Ҳоло навбати %1$s аст.</string>
+    <string name="announce_deck_count">Дар даста %1$d корт мондааст</string>
+    <string name="announce_player_cards">%1$s: %2$d корт</string>
+    <string name="announce_player_out_short">%1$s аз бозӣ баромад</string>
+    <string name="event_attacked">%1$s бо %2$s рафт</string>
+    <string name="event_thrown_in">%1$s корти %2$s-ро партофт</string>
+    <string name="event_defended">%1$s бо %2$s зад</string>
+    <string name="event_defended_detailed">%1$s корти %3$s-ро бо %2$s зад</string>
+    <string name="event_transferred">%1$s бо %2$s ба %3$s гузаронд</string>
+    <string name="event_proezdnoy">%1$s козири %2$s-ро нишон дода ба %3$s гузаронд</string>
+    <string name="event_declared_take">%1$s кортҳоро мегирад</string>
+    <string name="event_took_cards">%1$s %2$d корт гирифт</string>
+    <string name="event_bito">Бито!</string>
+    <string name="event_passed">%1$s пас гуфт</string>
+    <string name="event_player_out">%1$s аз бозӣ баромад</string>
+    <string name="result_win_title">Ғалаба!</string>
+    <string name="result_lose_title">Бохт (Дурак)</string>
+    <string name="result_draw_title">Мусовӣ!</string>
+    <string name="result_pogony_win_title">Ғалаба бо погон!</string>
+    <string name="result_pogony_double_win_title">Погонҳои дукарата!</string>
+    <string name="result_pogony_lose_title">Ба шумо погон овехтанд!</string>
+    <string name="result_loser_name">Бохта: %1$s</string>
+    <string name="result_team_win">Дастаи шумо ғолиб омад!</string>
+    <string name="result_team_lose">Дастаи ҳарифон ғолиб омад.</string>
+
+    <!-- Bluetooth -->
+    <string name="bt_title">Бозӣ тавассути Bluetooth</string>
+    <string name="bt_not_supported">Ин дастгоҳ Bluetooth-ро дастгирӣ намекунад.</string>
+    <string name="bt_disabled">Bluetooth хомӯш аст. Барои бозии наздик бе интернет Bluetooth-ро фаъол кунед.</string>
+    <string name="bt_enable_btn">Фаъол кардани Bluetooth</string>
+    <string name="bt_perm_title">Иҷозатҳои Bluetooth лозиманд</string>
+    <string name="bt_perm_rationale">Барномаи «Дурак.TJ» иҷозатҳои Bluetooth-ро танҳо барои ёфтани бозигарони наздик бе интернет истифода мебарад.</string>
+    <string name="bt_perm_denied">Иҷозатҳои Bluetooth дода нашуданд. Шумо метавонед офлайн зидди ботҳо бозӣ кунед.</string>
+    <string name="bt_create_table">Сохтани миз</string>
+    <string name="bt_join_table">Пайваст шудан ба миз</string>
+    <string name="bt_host_waiting">Интизори бозигарон… (%1$d/%2$d)</string>
+    <string name="bt_make_discoverable">Дастгоҳро намоён кардан</string>
+    <string name="bt_fill_with_bots">Пур кардани ҷойҳои холӣ бо ботҳо</string>
+    <string name="bt_start_match">Оғози бозии Bluetooth</string>
+    <string name="bt_scan_devices">Ҷустуҷӯи дастгоҳҳои наздик</string>
+    <string name="bt_paired_devices">Дастгоҳҳои пайвастшуда ва ёфтшуда</string>
+    <string name="bt_connecting">Пайвастшавӣ ба %1$s…</string>
+    <string name="bt_connected_waiting">Пайваст шуд! Интизори оғоз аз соҳиби миз…</string>
+    <string name="bt_peer_disconnected_title">Пайвасти бозигар қатъ шуд</string>
+    <string name="bt_peer_disconnected_msg">Пайвасти %1$s қатъ шуд. Бозиро бо иваз кардани ӯ ба бот идома медиҳед?</string>
+    <string name="bt_replace_with_bot">Иваз кардан бо бот</string>
+    <string name="bt_end_match">Қатъ кардани бозӣ</string>
+    <string name="bt_host_disconnected">Пайваст бо соҳиби миз қатъ шуд.</string>
+    <string name="bt_player_replaced_by_bot">%1$s бо бот иваз карда шуд.</string>
+    <string name="bt_your_name">Номи шумо</string>
+    <string name="bt_mode_2v2">Реҷаи дастаӣ 2 ба 2 (4 бозигар)</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Танзимот</string>
+    <string name="settings_language">Забони барнома</string>
+    <string name="lang_auto">Худкор (забони система)</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_tg">Тоҷикӣ</string>
+    <string name="lang_en">English</string>
+    <string name="settings_theme">Мавзӯи миз</string>
+    <string name="theme_green">Сабзи классикӣ</string>
+    <string name="theme_blue">Кабуди амиқ</string>
+    <string name="theme_burgundy">Сурхи шомгоҳӣ</string>
+    <string name="theme_light">Мавзӯи равшан</string>
+    <string name="settings_low_vision_section">Барои сустбинон ва намоиш</string>
+    <string name="settings_high_contrast">Реҷаи сустбинон / Контрасти баланд</string>
+    <string name="settings_four_color">Кортҳои 4-ранга (хишти кабуд, чилики сабз)</string>
+    <string name="settings_card_size">Андозаи кортҳо ва ҳуруф</string>
+    <string name="size_normal">Муқаррарӣ</string>
+    <string name="size_large">Калон</string>
+    <string name="size_xlarge">Хеле калон</string>
+    <string name="settings_sort_mode">Мураттабсозии кортҳо</string>
+    <string name="sort_suit">Аз рӯи намуд (козирҳо аз рост)</string>
+    <string name="sort_rank">Аз рӯи қиммат</string>
+    <string name="sort_none">Бе мураттабсозӣ</string>
+    <string name="settings_animation">Аниматсия</string>
+    <string name="anim_smooth">Нарм</string>
+    <string name="anim_fast">Тез</string>
+    <string name="anim_off">Хомӯш</string>
+    <string name="settings_accessibility_section">Скринридер ва идоракунӣ</string>
+    <string name="settings_confirm_move">Тасдиқи гард (муҳофизат аз пахши тасодуфӣ)</string>
+    <string name="settings_verbosity">Тафсилоти садодиҳӣ</string>
+    <string name="verbosity_concise">Кӯтоҳ</string>
+    <string name="verbosity_detailed">Муфассал</string>
+    <string name="settings_bot_speed">Суръати гарди ботҳо</string>
+    <string name="speed_slow">Оҳиста</string>
+    <string name="speed_medium">Миёна</string>
+    <string name="speed_fast">Тез</string>
+    <string name="settings_audio_section">Садо, овоздиҳӣ ва ларзиш</string>
+    <string name="settings_sound_enabled">Садоҳои кортҳо</string>
+    <string name="settings_sound_volume">Баландии садо: %1$d%%</string>
+    <string name="settings_voice_mode">Овоздиҳии бозӣ</string>
+    <string name="voice_mode_off">Хомӯш</string>
+    <string name="voice_mode_events">Танҳо рӯйдодҳо</string>
+    <string name="voice_mode_full">Пурра (рӯйдодҳо ва кортҳо)</string>
+    <string name="settings_voice_volume">Баландии овоздиҳӣ: %1$d%%</string>
+    <string name="settings_vibration">Ларзиш (вибратсия)</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Омор</string>
+    <string name="stats_overall">Умумӣ</string>
+    <string name="stats_by_mode">Аз рӯи реҷаҳо</string>
+    <string name="stats_by_difficulty">Аз рӯи сатҳи ботҳо</string>
+    <string name="stats_played">Бозиҳо</string>
+    <string name="stats_wins">Ғалабаҳо</string>
+    <string name="stats_losses">Бохтҳо</string>
+    <string name="stats_draws">Мусовӣ</string>
+    <string name="stats_win_rate">Фоизи ғалаба</string>
+    <string name="stats_best_streak">Беҳтарин силсила</string>
+    <string name="stats_pogony_given">Погон овехта шуд</string>
+    <string name="stats_pogony_received">Погон гирифта шуд</string>
+    <string name="stats_reset">Тоза кардани омор</string>
+    <string name="stats_reset_confirm_title">Ҳамаи оморро тоза мекунед?</string>
+    <string name="stats_reset_confirm_msg">Ҳамаи ғалабаҳо, бохтҳо, силсилаҳо ва шумораи погонҳо ҳазф мешаванд.</string>
+
+    <!-- Rules Screen -->
+    <string name="rules_title">Қоидаҳои бозии «Дурак»</string>
+    <string name="rules_body">
+        Ҳадафи бозӣ — ҳарчи зудтар аз ҳамаи кортҳои даст халос шудан аст. Бозигари охирин, ки бо корт мемонад, мағлуб («дурак») мешавад.\n\n
+        1. Тақсим ва козир: ба ҳар бозигар 6 корт дода мешавад. Корти поёнии даста намуди козирро муайян мекунад. Дар бозии аввал соҳиби козири хурдтарин меравад, дар бозии баъдӣ — зери бозигари бохта.\n\n
+        2. Ҳамла ва муҳофизат: ҳамлагар корт мегузорад, муҳофиз бояд онро бо корти баландтари ҳамон намуд ё бо козир занад (козир танҳо бо козири баландтар зада мешавад). Агар зада натавонад, тугмаи «Мегирам»-ро пахш мекунад.\n\n
+        3. Партофтанӣ: ҳамлагарон метавонанд кортҳои ҳамқиммати кортҳои рӯи мизро илова кунанд (то 5 корт пеш аз аввалин «Бито» агар фаъол бошад, сипас то 6 корт ва на бештар аз кортҳои муҳофиз дар оғози гард).\n\n
+        4. Гузарониданӣ: то замоне ки ягон корт зада нашудааст, муҳофиз метавонад бо корти ҳамқиммат ҳамларо ба бозигари навбатӣ гузаронад. Бо фаъол будани «Проездной», нишон додани козири ҳамқиммат як бор дар як гард навбатро бе партофтани корт мегузаронад.\n\n
+        5. Реҷаи «2 ба 2»: ҳамдастаҳо рӯ ба рӯ мешинанд ва ба якдигар ҳамла намекунанд. Вақте ки ҳар ду ҳамдаста аз бозӣ мебароянд, даста ғолиб мешавад.\n\n
+        6. Мусовӣ: агар бозигарони охирин дар як гард аз бозӣ бароянд, бозӣ мусовӣ анҷом меёбад.\n\n
+        7. Погонҳо: агар ин қоида фаъол бошад, даста холӣ шуда бошад ва ғолиб дар гарди охирин танҳо бо шашҳо (дар дастаи 24 корт — бо нуҳҳо, аз ҷумла козир) аз бозӣ барояд ва муҳофиз онҳоро зада натавониста бигирад, ба мағлуб погон (ягона ё дукарата) овехта мешавад.
+    </string>
+    <string name="settings_playable_first">Кортҳои мувофиқ дар аввали даст</string>
+    <string name="settings_ru_suit_style">Услуби номи намудҳо (русӣ)</string>
+    <string name="suit_style_classic">Классикӣ (пики, черви, бубны, трефы)</string>
+    <string name="suit_style_folk">Гуфтугӯӣ (пики, сердце, кирпич, крест)</string>
+</resources>

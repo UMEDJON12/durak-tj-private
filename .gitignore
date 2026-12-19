@@ -1,0 +1,30 @@
+# Signing & secrets
+signing/
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+key.properties
+local.properties
+google-services.json
+.env*
+
+# Build & cache artifacts
+build/
+.gradle/
+.cxx/
+node_modules/
+.dart_tool/
+tmp/
+*.apk
+*.aab
+*.zip
+*.log
+
+# IDE
+.idea/
+*.iml
+.DS_Store

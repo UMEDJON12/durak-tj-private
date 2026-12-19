@@ -1,0 +1,188 @@
+{
+  "version": "1.1.0",
+  "voice": "Puck",
+  "format": "ogg_vorbis_24khz_mono",
+  "languages": [
+    "ru",
+    "tg",
+    "en"
+  ],
+  "path_pattern": "voice/{lang}/{key}.ogg",
+  "card_key_pattern": "card_{rank.shortLabel.lowercase()}_{suit.name.lowercase()}",
+  "events": [
+    {
+      "key": "evt_new_game",
+      "ru": "Новая партия",
+      "tg": "Бозии нав",
+      "en": "New game"
+    },
+    {
+      "key": "evt_your_turn",
+      "ru": "Ваш ход",
+      "tg": "Навбати шумо",
+      "en": "Your turn"
+    },
+    {
+      "key": "evt_bito",
+      "ru": "Бито!",
+      "tg": "Бито!",
+      "en": "Discard!"
+    },
+    {
+      "key": "evt_take",
+      "ru": "Беру!",
+      "tg": "Мегирам!",
+      "en": "Take!"
+    },
+    {
+      "key": "evt_pass",
+      "ru": "Пас",
+      "tg": "Пас",
+      "en": "Pass"
+    },
+    {
+      "key": "evt_transfer",
+      "ru": "Перевод!",
+      "tg": "Гузаронид!",
+      "en": "Transfer!"
+    },
+    {
+      "key": "evt_proezdnoy",
+      "ru": "Проездной!",
+      "tg": "Проездной!",
+      "en": "Pass card!"
+    },
+    {
+      "key": "evt_trump_spades",
+      "ru": "Козырь — пики",
+      "tg": "Козир — қарға",
+      "en": "Spades are trump"
+    },
+    {
+      "key": "evt_trump_hearts",
+      "ru": "Козырь — черви",
+      "tg": "Козир — дил",
+      "en": "Hearts are trump"
+    },
+    {
+      "key": "evt_trump_diamonds",
+      "ru": "Козырь — бубны",
+      "tg": "Козир — хишт",
+      "en": "Diamonds are trump"
+    },
+    {
+      "key": "evt_trump_clubs",
+      "ru": "Козырь — трефы",
+      "tg": "Козир — чилик",
+      "en": "Clubs are trump"
+    },
+    {
+      "key": "evt_win",
+      "ru": "Вы победили!",
+      "tg": "Шумо ғолиб шудед!",
+      "en": "You win!"
+    },
+    {
+      "key": "evt_lose",
+      "ru": "Вы остались в дураках",
+      "tg": "Шумо дурак мондед",
+      "en": "You are the Durak"
+    },
+    {
+      "key": "evt_draw",
+      "ru": "Ничья",
+      "tg": "Мусовӣ",
+      "en": "Draw"
+    },
+    {
+      "key": "evt_team_win",
+      "ru": "Победа вашей команды!",
+      "tg": "Ғалабаи дастаи шумо!",
+      "en": "Your team wins!"
+    },
+    {
+      "key": "evt_team_lose",
+      "ru": "Ваша команда проиграла",
+      "tg": "Дастаи шумо бохт",
+      "en": "Your team lost"
+    },
+    {
+      "key": "evt_pogony_win",
+      "ru": "Победа с погонами!",
+      "tg": "Ғалаба бо погон!",
+      "en": "Victory with shoulder straps!"
+    },
+    {
+      "key": "evt_pogony_double_win",
+      "ru": "Победа с двойными погонами!",
+      "tg": "Ғалаба бо ду погон!",
+      "en": "Double shoulder straps victory!"
+    },
+    {
+      "key": "evt_pogony_lose",
+      "ru": "Вам повесили погоны!",
+      "tg": "Ба шумо погон овехтанд!",
+      "en": "You got shoulder straps!"
+    },
+    {
+      "key": "evt_player_out",
+      "ru": "Игрок вышел из игры",
+      "tg": "Бозингар аз бозӣ баромад",
+      "en": "Player is out"
+    }
+  ],
+  "card_keys": [
+    "card_2_spades",
+    "card_3_spades",
+    "card_4_spades",
+    "card_5_spades",
+    "card_6_spades",
+    "card_7_spades",
+    "card_8_spades",
+    "card_9_spades",
+    "card_10_spades",
+    "card_j_spades",
+    "card_q_spades",
+    "card_k_spades",
+    "card_a_spades",
+    "card_2_hearts",
+    "card_3_hearts",
+    "card_4_hearts",
+    "card_5_hearts",
+    "card_6_hearts",
+    "card_7_hearts",
+    "card_8_hearts",
+    "card_9_hearts",
+    "card_10_hearts",
+    "card_j_hearts",
+    "card_q_hearts",
+    "card_k_hearts",
+    "card_a_hearts",
+    "card_2_clubs",
+    "card_3_clubs",
+    "card_4_clubs",
+    "card_5_clubs",
+    "card_6_clubs",
+    "card_7_clubs",
+    "card_8_clubs",
+    "card_9_clubs",
+    "card_10_clubs",
+    "card_j_clubs",
+    "card_q_clubs",
+    "card_k_clubs",
+    "card_a_clubs",
+    "card_2_diamonds",
+    "card_3_diamonds",
+    "card_4_diamonds",
+    "card_5_diamonds",
+    "card_6_diamonds",
+    "card_7_diamonds",
+    "card_8_diamonds",
+    "card_9_diamonds",
+    "card_10_diamonds",
+    "card_j_diamonds",
+    "card_q_diamonds",
+    "card_k_diamonds",
+    "card_a_diamonds"
+  ]
+}

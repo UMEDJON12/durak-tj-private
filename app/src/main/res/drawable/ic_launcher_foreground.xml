@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back card tilted left -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M28,32 L58,24 Q62,23 63,27 L73,70 Q74,74 70,75 L40,83 Q36,84 35,80 L25,37 Q24,33 28,32 Z" />
+    <!-- Front card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1B1B1B"
+        android:strokeWidth="1.5"
+        android:pathData="M42,26 L74,26 Q78,26 78,30 L78,76 Q78,80 74,80 L42,80 Q38,80 38,76 L38,30 Q38,26 42,26 Z" />
+    <!-- Red diamond / trump emblem in center -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M58,40 L68,53 L58,66 L48,53 Z" />
+</vector>

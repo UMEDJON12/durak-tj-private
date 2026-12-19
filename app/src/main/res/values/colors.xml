@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#146C43</color>
+    <color name="brand_primary_dark">#0D4A2E</color>
+    <color name="brand_accent">#D4AF37</color>
+    <color name="surface_dark">#121A16</color>
+    <color name="surface_card">#1D2A23</color>
+    <color name="text_on_dark">#F5F7F6</color>
+    <color name="text_secondary_dark">#B8C7BF</color>
+
+    <!-- Table themes -->
+    <color name="table_green_bg">#114B32</color>
+    <color name="table_green_panel">#0B3623</color>
+    <color name="table_blue_bg">#102A4C</color>
+    <color name="table_blue_panel">#0A1D36</color>
+    <color name="table_burgundy_bg">#4A1525</color>
+    <color name="table_burgundy_panel">#330D19</color>
+    <color name="table_light_bg">#E9EFEA</color>
+    <color name="table_light_panel">#D5E2D8</color>
+    <color name="table_hc_bg">#000000</color>
+    <color name="table_hc_panel">#121212</color>
+
+    <!-- Suit colors -->
+    <color name="suit_black">#111111</color>
+    <color name="suit_red">#D32F2F</color>
+    <color name="suit_blue_4c">#0D47A1</color>
+    <color name="suit_green_4c">#1B5E20</color>
+    <color name="suit_red_hc">#FF1744</color>
+    <color name="suit_blue_hc">#2979FF</color>
+    <color name="suit_green_hc">#00C853</color>
+
+    <!-- Action buttons -->
+    <color name="btn_bito">#2E7D32</color>
+    <color name="btn_take">#C62828</color>
+    <color name="btn_transfer">#1565C0</color>
+    <color name="btn_confirm">#EF6C00</color>
+    <color name="btn_neutral">#37474F</color>
+    <color name="warning_bg">#5D4037</color>
+    <color name="warning_text">#FFE082</color>
+</resources>
