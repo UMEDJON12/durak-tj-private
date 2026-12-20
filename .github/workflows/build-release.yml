@@ -9,7 +9,7 @@ on:
         default: ""
         type: string
       publish_private_release:
-        description: "Publish artifacts to private GitHub Release"
+        description: "Publish the signed APK to GitHub Releases"
         required: false
         default: true
         type: boolean
@@ -25,6 +25,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Set up JDK 17
         uses: actions/setup-java@v6
@@ -47,6 +49,7 @@ jobs:
             echo "ERROR: Missing signing secrets" >&2
             exit 1
           fi
+          umask 077
           mkdir -p signing
           printf '%s' "$DURAK_KEYSTORE_JKS_BASE64" | base64 -d > signing/durak-tj-release.jks
           printf '%s' "$DURAK_KEYSTORE_PROPERTIES_BASE64" | base64 -d > signing/keystore.properties
@@ -65,6 +68,8 @@ jobs:
 
       - name: Verify signed APK
         id: verify
+        env:
+          TAG: ${{ inputs.release_tag }}
         run: |
           set -euo pipefail
           APK_PATH=$(find app/build/outputs/apk/release -name "*.apk" | head -n 1)
@@ -74,84 +79,31 @@ jobs:
           fi
           BUILD_TOOLS_DIR=$(ls -d "${ANDROID_HOME}/build-tools/"* | sort -V | tail -n 1)
           "$BUILD_TOOLS_DIR/apksigner" verify --print-certs "$APK_PATH"
-          "$BUILD_TOOLS_DIR/aapt2" dump badging "$APK_PATH" | head -n 10
+          "$BUILD_TOOLS_DIR/aapt2" dump badging "$APK_PATH" | sed -n '1,10p'
 
           VERSION_NAME=$(grep -m1 'versionName' app/build.gradle.kts | sed -E 's/.*"([^"]+)".*/\1/')
-          TAG="${{ github.event.inputs.release_tag }}"
-          if [ -z "$TAG" ]; then
-            TAG="v${VERSION_NAME}"
-          fi
-          OUT_DIR="/tmp/durak-artifacts"
-          rm -rf "$OUT_DIR" && mkdir -p "$OUT_DIR"
-          cp "$APK_PATH" "$OUT_DIR/Durak-TJ-${VERSION_NAME}-release.apk"
+          TAG="${TAG:-v${VERSION_NAME}}"
+          [[ "$TAG" =~ ^[A-Za-z0-9][A-Za-z0-9._-]*$ ]]
+          FILE="$RUNNER_TEMP/Durak-TJ-${VERSION_NAME}-release.apk"
+          cp "$APK_PATH" "$FILE"
+          echo "apk=$FILE" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
 
-          echo "version_name=${VERSION_NAME}" >> "$GITHUB_OUTPUT"
-          echo "release_tag=${TAG}" >> "$GITHUB_OUTPUT"
-          echo "out_dir=${OUT_DIR}" >> "$GITHUB_OUTPUT"
+      - name: Remove signing files
+        if: always()
+        run: rm -rf -- signing
 
-      - name: Package source backup and review zip
-        if: ${{ github.event.inputs.publish_private_release == 'true' || github.event.inputs.publish_private_release == true }}
-        env:
-          VERSION_NAME: ${{ steps.verify.outputs.version_name }}
-          OUT_DIR: ${{ steps.verify.outputs.out_dir }}
-        run: |
-          set -euo pipefail
-          FULL_ZIP="${OUT_DIR}/Durak-TJ-${VERSION_NAME}-Full-Source-PRIVATE.zip"
-          REVIEW_ZIP="${OUT_DIR}/Durak-TJ-${VERSION_NAME}_for_review.zip"
-
-          zip -qr "$FULL_ZIP" . \
-            -x ".git/*" \
-            -x ".gradle/*" \
-            -x "build/*" \
-            -x "app/build/*" \
-            -x ".cxx/*" \
-            -x "*.apk" \
-            -x "*.aab" \
-            -x "*.log"
-
-          zip -qr "$REVIEW_ZIP" . \
-            -x ".git/*" \
-            -x ".gradle/*" \
-            -x "build/*" \
-            -x "app/build/*" \
-            -x ".cxx/*" \
-            -x "signing/*" \
-            -x "keystore/*" \
-            -x "*.jks" \
-            -x "*.keystore" \
-            -x "*.p12" \
-            -x "*.pem" \
-            -x "*.key" \
-            -x "*keystore.properties" \
-            -x "*key.properties" \
-            -x "local.properties" \
-            -x "google-services.json" \
-            -x ".env*" \
-            -x "*.apk" \
-            -x "*.aab" \
-            -x "*.zip" \
-            -x "*.log"
-
-          ls -lh "$OUT_DIR"
-
-      - name: Publish private GitHub Release
-        if: ${{ github.event.inputs.publish_private_release == 'true' || github.event.inputs.publish_private_release == true }}
+      - name: Publish signed APK
+        if: ${{ inputs.publish_private_release }}
         env:
           GH_TOKEN: ${{ github.token }}
-          RELEASE_TAG: ${{ steps.verify.outputs.release_tag }}
-          VERSION_NAME: ${{ steps.verify.outputs.version_name }}
-          OUT_DIR: ${{ steps.verify.outputs.out_dir }}
+          TAG: ${{ steps.verify.outputs.tag }}
+          APK: ${{ steps.verify.outputs.apk }}
         run: |
           set -euo pipefail
-          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
-            gh release upload "$RELEASE_TAG" "$OUT_DIR"/* --clobber
+          [[ -f "$APK" && "$APK" == "$RUNNER_TEMP/"*.apk ]]
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK" --clobber
           else
-            gh release create "$RELEASE_TAG" "$OUT_DIR"/* \
-              --title "Игра дурака TJ ${VERSION_NAME} (${RELEASE_TAG})" \
-              --notes "Automated private CI build of Игра дурака TJ ${VERSION_NAME}."
+            gh release create "$TAG" "$APK" --target "$GITHUB_SHA" --title "$TAG" --notes "Signed release APK"
           fi
-
-      - name: Cleanup secrets and temp files
-        if: always()
-        run: |
-          rm -rf signing/durak-tj-release.jks signing/keystore.properties signing /tmp/durak-artifacts
